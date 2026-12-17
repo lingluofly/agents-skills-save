@@ -2,7 +2,7 @@
 
 > 个人沉淀的场景化 Skill 集合 —— 当你需要 Chatbot 在特定场景下给出**符合场景、符合要求**的产出时，直接取用对应的 Skill 即可。
 
-[![Skills](https://img.shields.io/badge/skills-4-brightgreen)](#skills-列表)
+[![Skills](https://img.shields.io/badge/skills-5-brightgreen)](#skills-列表)
 
 ## 简介
 
@@ -12,6 +12,7 @@
 
 | Skill | 说明 |
 | ----- | ---- |
+| [Agent 开发交付门禁 Skill](skills/agent开发交付门禁.md) | agent 全权开发时的交付规范：启动方式/产物路径必附、需用户操作即中断、git 提交强制 .py 门禁、开发红线与打包授权边界 |
 | [开发日志撰写 Skill](skills/开发日志撰写.md) | 非技术人员（运营/社区）撰写面向玩家的开发日志时使用的规范 |
 | [GitHub 提交规范 Skill](skills/github提交规范.md) | 生成、改写或审查 git commit message 与 PR 标题时使用的规范 |
 | [仓库结构管理 Skill](skills/仓库结构管理.md) | 规划、整理或重构仓库目录结构时使用的规范 |
@@ -28,6 +29,7 @@
 ```text
 agent-skills/
 ├── skills/                  # Skill 本体，每个文件一个场景
+│   ├── agent开发交付门禁.md
 │   ├── 开发日志撰写.md
 │   ├── github提交规范.md
 │   ├── 仓库结构管理.md
